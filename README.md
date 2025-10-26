@@ -1,12 +1,12 @@
 # pyx86_64_asm
 
-写着玩的。
+写着玩的, 这个库可以让你在 `python` 中内联 `x86_64` 汇编代码。
 
 仅支持 amd64/x86_64 windows。
 
 ## 使用方法
 
-简单演示 [test.py](./src/test.py):
+简单演示 [test.py](./src/test.py)
 
 ```python
 import ctypes
